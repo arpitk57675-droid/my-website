@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08051d">
+    <title>VEXA AI - Your Intelligent Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">V</div>
+            <h2>VEXA AI</h2>
+            <small>Your Intelligent Companion</small>
+        </div>
+
+        <nav>
+            <a href="#home" class="nav-link active">⌂ Home</a>
+            <a href="#chat" class="nav-link">▣ Chat</a>
+            <a href="#features" class="nav-link">⚒ Tools</a>
+            <a href="#features" class="nav-link">✧ Learning</a>
+            <a href="#about" class="nav-link">⚙ Settings</a>
+            <a href="#chat" class="nav-link">◷ History</a>
+            <a href="#about" class="nav-link">ⓘ About</a>
+        </nav>
+
+        <div class="free-box">♛ 100% Free<br>For Everyone</div>
+
+        <div class="online">
+            <span></span> VEXA AI Interface
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <header class="topbar">
+            <div>A New Intelligence That Understands You ✨</div>
+            <div class="top-right">
+                <select id="language">
+                    <option>English</option>
+                    <option>Hindi</option>
+                    <option>Spanish</option>
+                    <option>French</option>
+                </select>
+                <span class="profile">👤 Arpit</span>
+            </div>
+        </header>
+
+        <div class="content" id="home">
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome">
+                <div class="robot-area">
+                    <img src="assets/vexa.png" alt="VEXA AI Robot">
+                </div>
+
+                <div class="welcome-text">
+                    <h1><span>V</span>EXA AI</h1>
+                    <h3>Ask. Share. Get Solutions.</h3>
+                    <div class="intro">
+                        <h2>Hi! I'm Vexa 👋</h2>
+                        <p>Your AI companion. Tell me what's on your mind.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FEATURE CARDS -->
+            <section class="features" id="features">
+                <button class="feature-card" data-prompt="Help me with my studies.">
+                    <span>🎓</span>
+                    <h3>Study Help</h3>
+                    <p>Homework and exam preparation</p>
+                </button>
+
+                <button class="feature-card" data-prompt="Help me solve a problem.">
+                    <span>💡</span>
+                    <h3>Problem Solver</h3>
+                    <p>Find practical solutions</p>
+                </button>
+
+                <button class="feature-card" data-prompt="I want someone to listen to me.">
+                    <span>💜</span>
+                    <h3>Emotional Support</h3>
+                    <p>Talk freely, feel heard</p>
+                </button>
+
+                <button class="feature-card" data-prompt="Give me career guidance.">
+                    <span>💼</span>
+                    <h3>Career Guidance</h3>
+                    <p>Plan your future</p>
+                </button>
+
+                <button class="feature-card" data-prompt="Help me with a daily life problem.">
+                    <span>👥</span>
+                    <h3>Life Advice</h3>
+                    <p>Guidance for every age</p>
+                </button>
+
+                <button class="feature-card" data-prompt="Hello Vexa!">
+                    <span>🌐</span>
+                    <h3>Multilingual</h3>
+                    <p>Communicate across languages</p>
+                </button>
+            </section>
+
+            <!-- CHAT SECTION -->
+            <section class="chat-panel" id="chat">
+
+                <div class="chat-header">
+                    <div class="chat-avatar">✦</div>
+                    <div>
+                        <h3>Vexa AI</h3>
+                        <small>Always here to help you!</small>
+                    </div>
+                    <span class="chat-status">● Online</span>
+                </div>
+
+                <div class="messages" id="messages">
+                    <div class="message bot">
+                        <img src="assets/vexa.png" alt="Vexa">
+                        <div class="bubble">
+                            Hello! 👋<br>
+                            Welcome to VEXA AI.<br>
+                            How can I help you today?
+                        </div>
+                    </div>
+                </div>
+
+                <form class="chat-input" id="chatForm">
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Type your message..."
+                        autocomplete="off"
+                        required
+                    >
+                    <button type="submit" aria-label="Send message">➤</button>
+                </form>
+
+                <p class="disclaimer">
+                    VEXA AI can make mistakes. Verify important information.
+                </p>
+
+            </section>
+        </div>
+
+        <footer id="about">
+            <span>♛ Together for a Smarter Tomorrow</span>
+            <span>Created by Srishti Singh & Arpit Kumar ❤️</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
